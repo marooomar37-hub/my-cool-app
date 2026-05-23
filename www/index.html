@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. شاشة الدخول (Splash Screen) -->
+    <div id="splash-screen" class="splash-container">
+        <div class="splash-content">
+            <div class="bolt-icon">⚡</div>
+            <h1 class="loading-text">جاري الدخول...</h1>
+            <div class="spinner"></div>
+            <div class="developer-tag">تم تطويره بواسطة المبرمج OMAR SHALOBA</div>
+        </div>
+    </div>
+
+    <!-- 2. الصفحة الرئيسية (Home Page) - مخفية في الأول -->
+    <div id="main-page" class="main-container hidden">
+        <header class="app-header">
+            <h2>لوحة التحكم الفاجرة</h2>
+        </header>
+        
+        <main class="app-content">
+            <div class="input-group">
+                <label>Enter Your Number</label>
+                <input type="tel" id="user-number" placeholder="01xxxxxxxxx">
+            </div>
+
+            <div class="input-group">
+                <label>Enter number message</label>
+                <input type="number" id="msg-count" placeholder="العدد">
+            </div>
+
+            <button id="start-btn" class="gradient-btn">بدء التشغيل العالي</button>
+            <div id="status-message" class="status-msg"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
