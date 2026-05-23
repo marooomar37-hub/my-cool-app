@@ -1,0 +1,16 @@
+workflow:
+  name: Android Offline Game Build
+  max_build_duration: 60
+  instance_type: mac_mini_m1
+  environment:
+    groups:
+      - sign_keys
+    flutter: stable
+    xcode: latest
+    cocoapods: default
+  scripts:
+    - name: Build Android APK
+      script: |
+        flutter build apk --release --no-sound-null-safety
+  artifacts:
+    - build/app/outputs/flutter-apk/*.apk
